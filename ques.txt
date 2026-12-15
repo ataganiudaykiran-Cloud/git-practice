@@ -1,0 +1,20 @@
+1. List some of the commonly used shell commands.
+Interview-ready answer:
+Some of the commonly used Linux shell commands are:
+•	ls – Lists files and directories.
+•	pwd – Displays the present working directory.
+•	cd – Changes the current directory.
+•	mkdir – Creates a new directory.
+•	touch – Creates an empty file.
+•	cat – Displays the contents of a file.
+•	cp – Copies files and directories.
+•	mv – Moves or renames files.
+•	rm – Removes files or directories.
+•	grep – Searches for specific patterns in files.
+•	find – Searches for files and directories.
+•	chmod – Changes file permissions.
+•	ps – Displays running processes.
+•	top – Displays real-time process information.
+•	df – Displays disk space usage.
+•	free – Displays memory usage.
+
